@@ -11,7 +11,7 @@
 ![Version](https://img.shields.io/badge/Version-1.0.0-2563EB?style=flat-square)
 [![License](https://img.shields.io/badge/License-BSD--3--Clause-059669?style=flat-square)](https://opensource.org/licenses/BSD-3-Clause)
 
-**High-performance C++ SDK for PNDbotics robots, supporting robot state acquisition and precise hardware control.**
+**High-performance C++ SDK for Xbotics robots, supporting robot state acquisition and precise hardware control.**
 
 </div>
 
@@ -49,20 +49,26 @@ sudo apt-get install -y cmake g++ build-essential \
 
 ## 📦 Installation
 
-To build your own application with the SDK, you can install the pnd_sdk_cpp to your system directory:
+Clone the repository into `~/xbotics_sdk_cpp`. The existing `pndbotics` namespace and header paths are unchanged.
 
 ```bash
-cd ~/pnd_sdk_cpp
+git clone https://github.com/XboticsTech/xbotics_sdk_cpp.git ~/xbotics_sdk_cpp
+```
+
+To build your own application with the SDK, you can install the xbotics_sdk_cpp to your system directory:
+
+```bash
+cd ~/xbotics_sdk_cpp
 mkdir build
 cd build
 cmake .. 
 sudo make install
 ```
 
-Or install pnd_sdk_cpp to a specified directory:
+Or install xbotics_sdk_cpp to a specified directory:
 
 ```bash
-cd ~/pnd_sdk_cpp
+cd ~/xbotics_sdk_cpp
 mkdir build
 cd build
 cmake .. -DCMAKE_INSTALL_PREFIX=/opt/pndbotics_robotics
@@ -82,7 +88,7 @@ sudo make install
 ip a
 
 # Run the control example (replace enp59s0 with the wired network interface name)
-cd ~/pnd_sdk_cpp/build/bin
+cd ~/xbotics_sdk_cpp/build/bin
 sudo ./lite_ankle_swing_example enp3s0
 ```
 
@@ -95,8 +101,8 @@ sudo ./lite_ankle_swing_example enp3s0
 
 - Email: info@pndbotics.com
 - Wiki: https://wiki.pndbotics.com  
-- SDK: https://github.com/pndbotics/pnd_sdk_cpp  
-- Issues: https://github.com/pndbotics/pnd_sdk_cpp/issues
+- SDK: https://github.com/XboticsTech/xbotics_sdk_cpp
+- Issues: https://github.com/XboticsTech/xbotics_sdk_cpp/issues
 
 ## 📜 Version Log
 
@@ -108,8 +114,8 @@ sudo ./lite_ankle_swing_example enp3s0
 
 <div align="center">
 
-[![Website](https://img.shields.io/badge/Website-PNDbotics-black?)](https://www.pndbotics.com)
-[![Twitter](https://img.shields.io/badge/Twitter-@PNDbotics-1DA1F2?logo=twitter&logoColor=white)](https://x.com/PNDbotics)
+[![Website](https://img.shields.io/badge/Website-Xbotics-black?)](https://www.pndbotics.com)
+[![Twitter](https://img.shields.io/badge/X-Follow-1DA1F2?logo=twitter&logoColor=white)](https://x.com/PNDbotics)
 [![YouTube](https://img.shields.io/badge/YouTube-ff0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@PNDbotics)
 [![Bilibili](https://img.shields.io/badge/-bilibili-ff69b4?style=flat&labelColor=ff69b4&logo=bilibili&logoColor=white)](https://space.bilibili.com/303744535)
 
